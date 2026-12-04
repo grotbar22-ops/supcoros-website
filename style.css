@@ -10,3 +10,82 @@
 .page-hero{padding:42px 0 36px}.breadcrumb{font-size:10px;color:#8a907f;margin-bottom:42px}.page-title{font-size:clamp(48px,6vw,72px);line-height:.98;margin:0 0 22px}.page-intro{font-size:13px;line-height:1.8;color:#747b70;max-width:560px}.page-content{padding:30px 0 80px}.tech-hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding:32px 0 48px}.tech-art{height:340px;background:#f1f0e4}.tech-art svg{width:100%;height:100%}.soft-band{background:#eef0e7;padding:36px 0}.soft-band-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.soft-band h2{font:400 30px var(--serif);margin:0;color:var(--ink)}.soft-band h2 em{color:var(--olive)}.soft-band p{font-size:12px;line-height:1.8;color:#747b70}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:25px}.step{border-top:1px solid #d9ddcf;padding-top:22px}.step-no{font:italic 22px var(--serif);color:#81946e}.step h3{font:500 18px var(--serif);margin:12px 0}.step p{font-size:11px;line-height:1.7;color:#747b70}.principles{margin-top:30px}.principle{display:grid;grid-template-columns:55px 1fr 1.1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line);align-items:center}.principle span{font:italic 18px var(--serif);color:#8b9b77}.principle h3{font:500 19px var(--serif);margin:0}.principle p{font-size:11px;line-height:1.7;color:#747b70;margin:0}
 @media(max-width:900px){.header-inner{grid-template-columns:1fr auto}.main-nav{display:none;position:absolute;top:88px;left:0;right:0;background:var(--paper);padding:20px 28px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.main-nav.open{display:flex}.header-right{grid-column:2}.menu-toggle{display:block;border:0;background:none;color:var(--forest);font-size:22px}.hero-grid{grid-template-columns:1fr 1fr;gap:20px}.hero-art{height:300px}.product-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.site-header{height:74px}.header-inner{padding:0 18px}.brand{font-size:16px}.brand-mark{width:31px;height:31px}.header-right{gap:8px}.header-action{display:none}.main-nav{top:74px}.container{padding-left:20px;padding-right:20px}.hero{padding:38px 0 28px}.hero-grid{grid-template-columns:1fr;gap:8px}.hero h1{font-size:50px}.hero-art{height:245px;order:-1}.round-stamp{width:68px;height:68px;font-size:14px}.hero-caption{font-size:8px}.feature-inner{padding:13px 15px;gap:6px}.feature{font-size:9px;gap:6px;border:0;flex-direction:column;text-align:center}.feature svg{width:17px}.section{padding:48px 0}.section-head{display:block}.section-head .text-link{display:inline-block;margin-top:16px}.section-title{font-size:36px}.product-grid{grid-template-columns:1fr;gap:14px}.product-card{min-height:340px}.product-photo{height:190px}.botanical-panel{grid-template-columns:1fr;margin-top:40px}.botanical-art{min-height:230px}.botanical-copy{padding:30px 24px}.center-note{padding:52px 0}.footer-top{grid-template-columns:1fr 1fr}.footer-top>div:first-child{grid-column:1/-1}.footer-bottom{display:block}.footer-bottom span{display:block;margin-top:8px}.page-hero{padding:25px 0}.breadcrumb{margin-bottom:28px}.page-title{font-size:48px}.tech-hero{grid-template-columns:1fr;gap:20px}.tech-art{height:240px;order:-1}.soft-band-inner{grid-template-columns:1fr;gap:10px}.steps{grid-template-columns:1fr;gap:16px}.principle{grid-template-columns:35px 1fr;gap:12px}.principle p{grid-column:2}.page-content{padding-bottom:55px}}
+
+/* Screenshot fidelity pass — desktop proportions and spacing */
+.site-header{height:64px}
+.header-inner,.feature-inner,.footer-inner{max-width:900px}
+.header-inner{padding:0 24px;gap:22px}
+.brand{font-size:15px;letter-spacing:.12em;gap:9px}
+.brand-mark{width:34px;height:34px;flex:none}
+.main-nav{gap:20px}
+.main-nav a,.header-action,.language{font-size:10px}
+.header-right{gap:12px}
+.language{padding:7px 9px}
+.container{max-width:900px;padding-left:24px;padding-right:24px}
+.hero{padding:34px 0 24px}
+.hero-grid{grid-template-columns:.92fr 1.08fr;gap:28px;min-height:380px}
+.hero h1{font-size:64px;line-height:1}
+.hero-copy{font-size:11px;line-height:1.7;max-width:330px;margin-bottom:20px}
+.btn{padding:12px 16px;font-size:9px}
+.hero-art{height:340px}
+.round-stamp{width:72px;height:72px;font-size:14px}
+.round-stamp small{font-size:7px}
+.hero-caption{padding-top:16px;font-size:8px}
+.feature-inner{padding:15px 24px}
+.feature{font-size:10px;gap:10px}
+.section{padding:62px 0}
+.section-head{margin-bottom:24px}
+.section-title{font-size:42px;line-height:1.04}
+.section-desc{font-size:11px;max-width:410px}
+.product-grid{gap:15px}
+.product-card{min-height:360px;padding-bottom:16px}
+.product-photo{height:155px}
+.product-info{padding:16px 16px 0}
+.product-card h3{font-size:15px;margin:10px 0 5px}
+.product-subtitle{font-size:13px;margin-bottom:9px}
+.product-desc{font-size:10px;line-height:1.55}
+.product-bottom{font-size:9px;padding-top:10px}
+.botanical-panel{margin-top:62px;min-height:320px}
+.botanical-art{min-height:320px}
+.botanical-copy{padding:38px 26px}
+.botanical-copy h2{font-size:34px}
+.center-note{padding:68px 0 72px}
+.center-note .section-title{font-size:40px}
+.footer{padding:36px 0 20px}
+.footer-top{padding-bottom:26px}
+.footer-logo{font-size:25px}
+.page-hero{padding:18px 0 28px}
+.breadcrumb{margin-bottom:28px}
+.page-title{font-size:60px;line-height:1}
+.page-intro{font-size:11px;line-height:1.75;max-width:430px}
+.tech-hero{gap:32px;padding:12px 0 38px}
+.tech-art{height:345px}
+.soft-band{padding:30px 0}
+.soft-band-inner{gap:42px}
+.soft-band h2{font-size:29px}
+.soft-band p{font-size:11px;line-height:1.7}
+.page-content{padding:28px 0 70px}
+.steps{gap:24px}
+.step h3{font-size:17px}
+.step p,.principle p{font-size:10px}
+.principle{padding:18px 0}
+@media(max-width:900px){
+ .site-header{height:64px}
+ .header-inner{padding:0 22px}
+ .main-nav{top:64px}
+ .container{max-width:900px;padding-left:22px;padding-right:22px}
+ .hero-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .site-header{height:70px}
+ .header-inner{padding:0 18px}
+ .main-nav{top:70px}
+ .container{padding-left:20px;padding-right:20px}
+ .hero{padding:30px 0 24px}
+ .hero h1{font-size:48px}
+ .hero-art{height:235px}
+ .section{padding:46px 0}
+ .section-title{font-size:35px}
+ .page-title{font-size:46px}
+ .tech-art{height:235px}
+}
