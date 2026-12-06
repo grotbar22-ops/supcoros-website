@@ -2,6 +2,14 @@
 /* Updated homepage brand and watercolor hero artwork */
 .brand-image{display:flex;align-items:center;width:180px;height:52px;overflow:hidden;gap:0;letter-spacing:normal}.brand-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}.hero-art{width:100%;aspect-ratio:7/6;height:auto;min-height:0;overflow:hidden;background:#f5f2e8}.hero-forest-image{display:block;width:100%;height:100%;object-fit:contain;object-position:center center}
 @media(max-width:600px){.brand-image{width:148px;height:46px}.hero-art{width:100%;aspect-ratio:7/6;height:auto}}
+
+/* Homepage hero adapted to the currently uploaded portrait forest image (2:3) */
+.hero-grid{grid-template-columns:.92fr 1.08fr;align-items:center;min-height:540px;gap:34px}
+.hero-art{position:relative;width:min(100%,320px);height:auto;aspect-ratio:2/3;justify-self:center;overflow:hidden;background:#f5f2e8}
+.hero-forest-image{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+.round-stamp{right:1%;top:2%}
+@media(max-width:900px){.hero-grid{min-height:0;grid-template-columns:.92fr 1.08fr;gap:20px}.hero-art{width:min(100%,290px);height:auto;aspect-ratio:2/3}}
+@media(max-width:600px){.hero-grid{grid-template-columns:1fr;gap:22px}.hero-art{order:-1;width:min(100%,290px);height:auto;aspect-ratio:2/3}.hero h1{font-size:48px}}
 </style></head><body>
 <header class="site-header"><div class="header-inner"><a class="brand brand-image" href="index.html" aria-label="SUPCOROS — главная"><img src="assets/supcoros-logo.webp" alt="SUPCOROS"></a><nav class="main-nav"><a class="active" href="index.html">Главная</a><a href="catalog.html">Продукты</a><a href="cryotechnology.html">Криотехнология</a><a href="brand.html">О бренде</a></nav><div class="header-right"><a class="header-action" href="catalog.html">Найти свой состав ↗</a><button class="language">◎ RU⌄</button><button class="menu-toggle" aria-label="Открыть меню" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button></div></div></header>
 <main><section class="hero"><div class="container"><div class="hero-grid"><div><p class="eyebrow">ПРИРОДА И КРИОТЕХНОЛОГИЯ</p><h1>Сила природы.<br><em>В каждой</em><br>частице.</h1><p class="hero-copy">Натуральные криокомплексы SUPCOROS. Растительные ингредиенты и бережный подход к вашему ежедневному рациону.</p><a class="btn" href="catalog.html">Смотреть продукты <span>↗</span></a></div><div class="hero-art"><img class="hero-forest-image" src="assets/home-forest.webp" alt="Акварельная иллюстрация леса с рябиной"><div class="round-stamp">100%<small>натуральный<br>состав</small></div></div></div><div class="hero-caption"><span>РАСТИТЕЛЬНЫЕ И БЕЛКОВО-РАСТИТЕЛЬНЫЕ КОМПЛЕКСЫ</span><span>Знакомство с SUPCOROS　 ↓</span></div></div></section>
