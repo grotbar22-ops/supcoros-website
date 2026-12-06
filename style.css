@@ -113,3 +113,26 @@
  .header-action{display:none}
  .header-inner{min-height:62px;padding:8px 18px}
 }
+
+
+/* Editorial layouts for the Nature, Gift, Loyalty, Delivery and Contacts pages */
+.editorial-hero{grid-template-columns:1fr .95fr;gap:46px;padding-top:10px;padding-bottom:42px}
+.editorial-hero .page-title{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;color:var(--ink);font-size:clamp(48px,6vw,66px);line-height:1;margin:0 0 22px}
+.editorial-hero .page-intro{font-size:12px;line-height:1.8;color:#747b70;max-width:430px;margin:0 0 22px}
+.editorial-art{height:345px;position:relative;overflow:hidden;background:#eef0e7;display:grid;place-items:center}
+.editorial-art:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 65%,#29483212)}
+.editorial-art img{width:100%;height:100%;display:block;object-fit:cover}
+.forest-art img,.loyalty-art img,.contacts-art img{object-fit:cover;object-position:center}
+.gift-art img,.delivery-art img{object-fit:contain;padding:12px;background:linear-gradient(135deg,#f5f2e7,#e9eddf)}
+.editorial-panel .botanical-art{min-height:320px;display:grid;place-items:center;background:#f1f0e5}
+.editorial-panel .botanical-art img{width:100%;height:100%;min-height:320px;object-fit:cover;display:block}
+.editorial-panel .botanical-copy{padding:42px 34px}
+.editorial-panel .botanical-copy .eyebrow{margin-bottom:14px}
+.editorial-panel .botanical-copy .text-link{display:inline-block;margin-top:12px}
+.editorial-callout{margin-top:54px;background:#294832;color:#f5f2e7;padding:38px 42px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.editorial-callout h2{font:400 30px/1.15 var(--serif);color:#f5f2e7;margin:0}
+.editorial-callout h2 em{color:#c3d0a6}
+.editorial-callout .btn{flex:none}
+.disclaimer{font-size:10px;line-height:1.7;color:#929789;border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:900px){.editorial-hero{gap:24px}.editorial-art{height:300px}.editorial-panel .botanical-copy{padding:30px 24px}}
+@media(max-width:600px){.editorial-hero{grid-template-columns:1fr;gap:22px;padding-top:0}.editorial-hero .page-title{font-size:46px}.editorial-art{height:260px;order:-1}.editorial-panel{grid-template-columns:1fr}.editorial-panel .botanical-art,.editorial-panel .botanical-art img{min-height:220px}.editorial-callout{display:block;padding:28px 24px;margin-top:40px}.editorial-callout h2{font-size:25px;margin-bottom:20px}}
