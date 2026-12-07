@@ -180,3 +180,31 @@
   .footer-watercolor-logo{padding:22px 14px 18px}
   .footer-watercolor-logo img{width:100%}
 }
+
+
+/* Centered SUPCOROS logo above the title on every page */
+.page-hero .breadcrumb::after,
+.detail-crumb::after{
+  content:"";
+  display:block;
+  width:min(230px,58vw);
+  height:72px;
+  margin:24px auto 10px;
+  background:url("assets/supcoros-logo.webp") center/contain no-repeat;
+}
+.detail-crumb::after{margin:18px auto 24px}
+.hero-grid::before{
+  content:"";
+  grid-column:1/-1;
+  justify-self:center;
+  width:min(230px,58vw);
+  height:72px;
+  margin:0 auto 2px;
+  background:url("assets/supcoros-logo.webp") center/contain no-repeat;
+}
+@media(max-width:600px){
+  .page-hero .breadcrumb::after,.detail-crumb::after,.hero-grid::before{
+    width:min(190px,62vw);height:58px
+  }
+  .page-hero .breadcrumb::after{margin:18px auto 6px}
+}
