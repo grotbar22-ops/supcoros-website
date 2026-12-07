@@ -182,31 +182,105 @@
 }
 
 
-/* Centered original watercolor SUPCOROS logo above every page title */
+/* Reference layout: watercolor logo centered at the top of the header, navigation below */
 .page-hero .breadcrumb::after,
-.detail-crumb::after{
-  content:"";
+.detail-crumb::after,
+.hero-grid::before{content:none!important}
+.site-header{
+  height:98px;
+  min-height:98px;
+  position:sticky;
+  top:0;
+  z-index:30;
+  background:#fbfaf5f5;
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid #e8e8df;
+}
+.header-inner{
+  position:relative;
+  width:100%;
+  max-width:900px;
+  height:98px;
+  min-height:98px;
+  margin:0 auto;
+  padding:4px 18px 6px;
+  display:flex;
+  flex-direction:column;
+  flex-wrap:nowrap;
+  align-items:center;
+  justify-content:flex-end;
+  gap:0;
+}
+.header-inner .brand,
+.header-inner .brand-image{
+  position:absolute;
+  top:3px;
+  left:50%;
+  transform:translateX(-50%);
   display:block;
-  width:min(620px,90vw);
-  height:205px;
-  margin:16px auto 22px;
+  width:178px;
+  height:42px;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+  font-size:0;
+  line-height:0;
   background:url("assets/SUPCOROS_watercolor_footer_1_300dpi.png") center/contain no-repeat;
 }
-.detail-crumb::after{margin:12px auto 24px}
-.hero-grid::before{
-  content:"";
-  grid-column:1/-1;
-  justify-self:center;
-  width:min(620px,90vw);
-  height:205px;
-  margin:0 auto 6px;
-  background:url("assets/SUPCOROS_watercolor_footer_1_300dpi.png") center/contain no-repeat;
+.header-inner .brand img,
+.header-inner .brand .brand-mark{display:none!important}
+.header-inner .main-nav{
+  order:0;
+  display:flex;
+  flex:0 0 auto;
+  width:100%;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:5px 16px;
+  padding:0 0 1px;
+  margin:0;
+}
+.header-inner .main-nav a,
+.header-inner .header-action,
+.header-inner .language{font-size:10px}
+.header-inner .header-right{
+  display:none!important;
+}
+@media(max-width:900px){
+  .site-header{height:94px;min-height:94px}
+  .header-inner{height:94px;min-height:94px;padding:4px 14px 6px}
+  .header-inner .brand,.header-inner .brand-image{width:160px;height:38px;top:3px}
+  .header-inner .main-nav{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    width:100%;
+    padding:14px 20px 18px;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 10px 20px #293f3110;
+  }
+  .header-inner .main-nav.open{display:flex}
+  .header-inner .header-right{
+    display:flex!important;
+    position:absolute;
+    right:14px;
+    bottom:10px;
+    margin:0;
+  }
+  .header-inner .header-right .header-action,
+  .header-inner .header-right .language{display:none}
+  .header-inner .header-right .menu-toggle{display:block;border:0;background:none;color:var(--forest);font-size:22px}
 }
 @media(max-width:600px){
-  .page-hero .breadcrumb::after,.detail-crumb::after,.hero-grid::before{
-    width:min(94vw,520px);
-    height:160px;
-  }
-  .page-hero .breadcrumb::after{margin:10px auto 18px}
-  .detail-crumb::after{margin:8px auto 18px}
+  .site-header{height:88px;min-height:88px}
+  .header-inner{height:88px;min-height:88px;padding:3px 12px 5px}
+  .header-inner .brand,.header-inner .brand-image{width:148px;height:35px;top:2px}
+  .header-inner .header-right{bottom:8px;right:12px}
 }
