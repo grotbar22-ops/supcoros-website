@@ -182,29 +182,31 @@
 }
 
 
-/* Centered SUPCOROS logo above the title on every page */
+/* Centered original watercolor SUPCOROS logo above every page title */
 .page-hero .breadcrumb::after,
 .detail-crumb::after{
   content:"";
   display:block;
-  width:min(230px,58vw);
-  height:72px;
-  margin:24px auto 10px;
-  background:url("assets/supcoros-logo.webp") center/contain no-repeat;
+  width:min(620px,90vw);
+  height:205px;
+  margin:16px auto 22px;
+  background:url("assets/SUPCOROS_watercolor_footer_1_300dpi.png") center/contain no-repeat;
 }
-.detail-crumb::after{margin:18px auto 24px}
+.detail-crumb::after{margin:12px auto 24px}
 .hero-grid::before{
   content:"";
   grid-column:1/-1;
   justify-self:center;
-  width:min(230px,58vw);
-  height:72px;
-  margin:0 auto 2px;
-  background:url("assets/supcoros-logo.webp") center/contain no-repeat;
+  width:min(620px,90vw);
+  height:205px;
+  margin:0 auto 6px;
+  background:url("assets/SUPCOROS_watercolor_footer_1_300dpi.png") center/contain no-repeat;
 }
 @media(max-width:600px){
   .page-hero .breadcrumb::after,.detail-crumb::after,.hero-grid::before{
-    width:min(190px,62vw);height:58px
+    width:min(94vw,520px);
+    height:160px;
   }
-  .page-hero .breadcrumb::after{margin:18px auto 6px}
+  .page-hero .breadcrumb::after{margin:10px auto 18px}
+  .detail-crumb::after{margin:8px auto 18px}
 }
