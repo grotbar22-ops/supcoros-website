@@ -152,3 +152,8 @@
 @media(max-width:900px){
   .main-nav a{font-size:15px}
 }
+
+
+/* Larger navigation labels */
+.main-nav a{font-size:15px}
+@media(max-width:900px){.main-nav a{font-size:17px}}
