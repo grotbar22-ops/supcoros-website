@@ -365,3 +365,9 @@
   .header-inner .main-nav{gap:8px}
   .hero-grid{gap:42px}
 }
+
+
+/* Enlarge the complete desktop site composition by 30% at browser zoom 100% */
+@media(min-width:901px){
+  body{zoom:1.3}
+}
