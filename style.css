@@ -371,3 +371,68 @@
 @media(min-width:901px){
   body{zoom:1.56}
 }
+
+
+/* Homepage desktop composition — align the hero with the supplied reference */
+@media(min-width:901px){
+  body:has(.hero-grid) .site-header{height:102px;min-height:102px}
+  body:has(.hero-grid) .header-inner{
+    max-width:1120px;
+    height:102px;
+    min-height:102px;
+    padding:4px 28px 7px;
+  }
+  body:has(.hero-grid) .header-inner .brand,
+  body:has(.hero-grid) .header-inner .brand-image{
+    width:190px;
+    height:48px;
+    top:3px;
+  }
+  body:has(.hero-grid) .header-inner .main-nav{
+    justify-content:space-between;
+    gap:10px;
+    padding:0 2px 2px;
+  }
+  body:has(.hero-grid) .hero{padding:58px 0 24px}
+  body:has(.hero-grid) .hero .container{
+    max-width:900px;
+    padding-left:16px;
+    padding-right:16px;
+  }
+  body:has(.hero-grid) .hero-grid{
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:64px;
+    min-height:500px;
+  }
+  body:has(.hero-grid) .hero-grid>div:first-child{
+    max-width:380px;
+    position:relative;
+  }
+  body:has(.hero-grid) .hero h1{
+    font-size:68px;
+    line-height:.98;
+    margin:0 0 24px;
+  }
+  body:has(.hero-grid) .hero-copy{
+    max-width:350px;
+    font-size:12px;
+    line-height:1.75;
+    margin:0 0 24px;
+  }
+  body:has(.hero-grid) .hero-art{
+    width:100%;
+    max-width:340px;
+    height:auto;
+    aspect-ratio:2/3;
+    justify-self:center;
+  }
+  body:has(.hero-grid) .hero-caption{
+    margin-top:8px;
+    padding-top:16px;
+  }
+}
+@media(min-width:901px) and (max-width:1150px){
+  body:has(.hero-grid) .hero-grid{gap:38px}
+  body:has(.hero-grid) .hero h1{font-size:60px}
+}
