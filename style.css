@@ -320,3 +320,48 @@
   .header-inner .brand-image{width:165px;height:39px}
   .footer-watercolor-logo img{width:min(100%,490px)}
 }
+
+
+/* Desktop 100% browser zoom: match the supplied reference composition */
+@media(min-width:901px){
+  .site-header{height:102px;min-height:102px}
+  .header-inner{
+    max-width:980px;
+    height:102px;
+    min-height:102px;
+    padding:4px 18px 7px;
+  }
+  .header-inner .brand,
+  .header-inner .brand-image{
+    width:160px;
+    height:40px;
+    top:4px;
+  }
+  .header-inner .main-nav{
+    width:100%;
+    justify-content:space-between;
+    gap:10px;
+    padding:0 0 2px;
+  }
+  .header-inner .main-nav a{font-size:10px}
+  .container{
+    max-width:880px;
+    padding-left:16px;
+    padding-right:16px;
+  }
+  .hero{padding:62px 0 24px}
+  .hero-grid{
+    grid-template-columns:1fr 1fr;
+    gap:72px;
+    min-height:465px;
+  }
+  .hero h1{font-size:64px;line-height:.96}
+  .hero-copy{font-size:11px;max-width:310px}
+  .hero-art{height:465px}
+  .hero-caption{padding-top:16px}
+}
+@media(min-width:901px) and (max-width:1100px){
+  .header-inner{max-width:940px}
+  .header-inner .main-nav{gap:8px}
+  .hero-grid{gap:42px}
+}
