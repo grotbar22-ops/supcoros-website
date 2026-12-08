@@ -7,44 +7,70 @@
 <meta name="description" content="Подарочная карта SUPCOROS. Выберите желаемый номинал и оставьте запрос на оформление.">
 <link rel="stylesheet" href="style.css">
 <style>
-.gift-page{max-width:900px;margin:0 auto;padding:24px 24px 76px}
-.gift-banner{position:relative;min-height:112px;display:flex;align-items:center;padding:22px 34px;margin:0 0 28px;background:linear-gradient(105deg,#e9eee2 0%,#f4f3e9 62%,#e6eadc 100%);overflow:hidden}
-.gift-banner:after{content:"";position:absolute;right:-20px;top:-95px;width:280px;height:280px;border:1px solid #9dad8b55;border-radius:50%;box-shadow:0 0 0 24px #9dad8b12,0 0 0 48px #9dad8b0d}
-.gift-banner .eyebrow{margin:0 0 8px}
-.gift-banner h1{font:400 clamp(30px,4vw,42px)/1.08 var(--serif);color:var(--ink);margin:0}
-.gift-banner h1 em{color:var(--olive)}
-.gift-order{display:grid;grid-template-columns:1.12fr .88fr;gap:26px;align-items:start}
-.gift-preview{background:#f2f2ef;border-radius:7px;padding:18px;display:flex;align-items:center;justify-content:center;min-height:540px}
-.gift-preview img{display:block;width:100%;height:auto;max-height:660px;object-fit:contain;box-shadow:0 12px 30px #4c351c18}
+.gift-page{max-width:760px;margin:0 auto;padding:36px 22px 64px;color:#202820}
+.gift-intro{max-width:610px;margin:0 auto 30px}
+.gift-intro .eyebrow{margin:0 0 12px}
+.gift-intro h1{font:600 clamp(28px,3.8vw,38px)/1.12 var(--sans);letter-spacing:-.035em;color:#202820;margin:0 0 13px}
+.gift-intro>p:last-child{max-width:590px;font:12px/1.75 var(--sans);color:#788074;margin:0}
+.gift-highlights,.gift-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gift-highlight{min-height:145px;border:1px solid #e4e8e2;border-radius:8px;padding:17px 15px 14px;position:relative;background:#fff}
+.gift-highlight-green{border-color:#d6e2d2}.gift-highlight-blue{border-color:#d9e1f4}.gift-highlight-lime{border-color:#e2e8c7}
+.gift-symbol{font:700 19px var(--sans);color:#9aae94;display:block;margin-bottom:22px}
+.gift-highlight-blue .gift-symbol{color:#8ba3dc}.gift-highlight-lime .gift-symbol{color:#b4cf57}
+.gift-highlight h2{font:600 12px var(--sans);margin:0 0 7px;color:#303a31}
+.gift-highlight p{font:10px/1.55 var(--sans);color:#899087;margin:0}
+.gift-how{margin:34px 0 32px}
+.gift-section-title{font:700 13px var(--sans);letter-spacing:.015em;margin:0 0 12px;color:#252d27}
+.gift-steps article{background:#f3f5fa;border-radius:8px;min-height:115px;padding:15px 14px}
+.gift-steps article:nth-child(2){background:#f1f4fa}.gift-steps article:nth-child(3){background:#f3f6eb}
+.gift-steps article>span{display:block;font:700 16px var(--sans);color:#9eb4e8;margin-bottom:17px}
+.gift-steps article:nth-child(3)>span{color:#b4ca59}
+.gift-steps h3{font:600 11px var(--sans);margin:0 0 6px;color:#303a31}
+.gift-steps p{font:10px/1.5 var(--sans);color:#899087;margin:0}
+.gift-order{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:start;margin:34px 0}
+.gift-art{background:#f5f4ef;border-radius:8px;padding:12px;text-align:center}
+.gift-art img{display:block;width:100%;height:auto;max-height:490px;object-fit:contain;border-radius:4px}
+.gift-art p{font:italic 10px var(--serif);color:#77846c;margin:10px 0 2px}
 .gift-form{padding:3px 0}
-.gift-form h2{font:500 19px var(--serif);color:var(--ink);margin:0 0 20px}
-.gift-field{margin:0 0 16px}
-.gift-field label,.gift-label{display:block;font-size:11px;color:#586454;margin:0 0 7px}
-.gift-input,.gift-select,.gift-textarea{width:100%;border:1px solid #dfe2d7;border-radius:4px;background:#fff;padding:11px 12px;font:12px var(--sans);color:var(--ink);outline:none}
-.gift-input:focus,.gift-select:focus,.gift-textarea:focus{border-color:#8b9b76;box-shadow:0 0 0 2px #8b9b761a}
-.gift-textarea{min-height:76px;resize:vertical}
-.gift-radio-row{display:flex;gap:8px;flex-wrap:wrap}
-.gift-choice{position:relative}
-.gift-choice input{position:absolute;opacity:0;pointer-events:none}
-.gift-choice span{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 13px;border:1px solid #dfe2d7;border-radius:4px;background:#fff;font-size:11px;color:#5e6858;cursor:pointer}
+.gift-form h2{font:600 15px var(--sans);color:#252d27;margin:0 0 18px}
+.gift-field{margin:0 0 13px}
+.gift-field label,.gift-label{display:block;font:11px var(--sans);color:#525e53;margin:0 0 6px}
+.gift-input,.gift-textarea{box-sizing:border-box;width:100%;border:1px solid #e0e3de;border-radius:5px;background:#fff;padding:10px 11px;font:11px var(--sans);color:#303a31;outline:none}
+.gift-input:focus,.gift-textarea:focus{border-color:#8b9b76;box-shadow:0 0 0 2px #8b9b761a}
+.gift-textarea{min-height:64px;resize:vertical}
+.gift-radio-row{display:flex;gap:7px;flex-wrap:wrap}
+.gift-choice{position:relative}.gift-choice input{position:absolute;opacity:0;pointer-events:none}
+.gift-choice span{display:inline-flex;align-items:center;justify-content:center;min-height:31px;padding:0 11px;border:1px solid #e0e3de;border-radius:5px;background:#fff;font:10px var(--sans);color:#5e6858;cursor:pointer}
 .gift-choice input:checked+span{border:1.5px solid #405744;color:#304b36;background:#f4f6ef}
-.gift-check{display:flex;gap:8px;align-items:flex-start;font-size:10px;line-height:1.5;color:#6d7667;margin:12px 0 18px}
+.gift-check{display:flex;gap:8px;align-items:flex-start;font:10px/1.5 var(--sans);color:#6d7667;margin:10px 0 15px}
 .gift-check input{accent-color:#6e8b50;margin-top:1px}
-.gift-submit{display:flex;width:100%;min-height:42px;align-items:center;justify-content:center;background:#38563e;color:#fff;text-decoration:none;border:0;border-radius:4px;font:500 11px var(--sans);letter-spacing:.04em;transition:background .2s}
+.gift-submit{display:flex;width:100%;min-height:39px;align-items:center;justify-content:center;background:#38563e;color:#fff;text-decoration:none;border:0;border-radius:5px;font:600 10px var(--sans);letter-spacing:.04em}
 .gift-submit:hover{background:#294431}
-.gift-note{font-size:10px;line-height:1.65;color:#89907f;margin:12px 0 0}
-.gift-bottom{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;border-top:1px solid var(--line);margin-top:42px;padding-top:24px}
-.gift-bottom h2{font:400 22px var(--serif);margin:0 0 7px;color:var(--ink)}
-.gift-bottom p{font-size:11px;line-height:1.65;color:#778071;margin:0}
-.gift-bottom a{justify-self:end}
-@media(max-width:700px){
- .gift-page{padding:18px 18px 56px}
- .gift-banner{min-height:100px;padding:18px 20px;margin-bottom:20px}
- .gift-order{grid-template-columns:1fr;gap:22px}
- .gift-preview{min-height:0;padding:12px}
- .gift-preview img{max-height:650px;max-width:420px}
- .gift-form{padding:0 2px}
- .gift-bottom{grid-template-columns:1fr;gap:14px}
+.gift-note{font:9px/1.6 var(--sans);color:#89907f;margin:10px 0 0}
+.gift-faq{margin:34px 0 0}
+.gift-faq-lead{font:11px var(--sans);color:#788074;margin:-4px 0 13px}
+.gift-faq details{border:1px solid #e6e8e5;border-bottom:0;padding:0 11px}
+.gift-faq details:first-of-type{border-radius:6px 6px 0 0}
+.gift-faq details:last-of-type{border-bottom:1px solid #e6e8e5;border-radius:0 0 6px 6px}
+.gift-faq summary{list-style:none;cursor:pointer;padding:11px 18px 10px 0;position:relative;font:10px var(--sans);color:#455044}
+.gift-faq summary::-webkit-details-marker{display:none}
+.gift-faq summary:after{content:"⌄";position:absolute;right:2px;top:8px;color:#8b9488;font-size:15px}
+.gift-faq details[open] summary:after{content:"⌃"}
+.gift-faq details p{font:10px/1.6 var(--sans);color:#899087;margin:0;padding:0 0 11px}
+.gift-bottom{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border-top:1px solid #e8eae5;margin-top:28px;padding-top:20px}
+.gift-bottom h2{font:500 19px var(--serif);margin:0 0 6px;color:#303a31}
+.gift-bottom p{font:10px/1.6 var(--sans);color:#778071;margin:0}
+.gift-bottom a{justify-self:end;font-size:10px}
+@media(max-width:620px){
+ .gift-page{padding:28px 18px 52px}
+ .gift-highlights,.gift-steps{grid-template-columns:1fr;gap:8px}
+ .gift-highlight{min-height:0;padding:13px 14px}
+ .gift-symbol{margin-bottom:10px}
+ .gift-steps article{min-height:0;padding:13px 14px}
+ .gift-steps article>span{margin-bottom:8px}
+ .gift-order{grid-template-columns:1fr;gap:18px}
+ .gift-art img{max-height:520px;max-width:380px;margin:auto}
+ .gift-bottom{grid-template-columns:1fr;gap:10px}
  .gift-bottom a{justify-self:start}
 }
 </style>
@@ -53,23 +79,56 @@
 <header class="site-header"><div class="header-inner"><a class="brand brand-image" href="index.html" aria-label="SUPCOROS — главная"><img src="assets/supcoros-logo.webp" alt="SUPCOROS"></a><nav class="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="brand.html">О бренде</a><a href="cryotechnology.html">Криотехнология</a><a href="nature.html">Природа</a><a class="active" href="gift.html">Подарочная карта</a><a href="loyalty.html">Лояльность</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></nav><div class="header-right"><a class="header-action" href="catalog.html">Найти свой состав ↗</a><button class="language" type="button">◎ RU⌄</button><button class="menu-toggle" type="button" aria-label="Открыть меню" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button></div></div></header>
 <main>
 <section class="gift-page">
- <div class="gift-banner"><div><p class="eyebrow">ПОДАРОК ОТ SUPCOROS</p><h1>Подарочная карта <em>SUPCOROS</em></h1></div></div>
- <div class="gift-order">
-  <div class="gift-preview"><img src="assets/SUPCOROS_gift_card_wood_300dpi.png" alt="Подарочная карта SUPCOROS на фоне спила дерева"></div>
-  <div class="gift-form">
-   <h2>Подарочная карта</h2>
-   <div class="gift-field"><label for="gift-value">Желаемый номинал</label><input class="gift-input" id="gift-value" name="nominal" type="number" min="1" step="1" placeholder="Укажите сумму в рублях"></div>
-   <div class="gift-field"><span class="gift-label">Для кого карта</span><div class="gift-radio-row"><label class="gift-choice"><input type="radio" name="gift-for" value="recipient" checked><span>Это подарок</span></label><label class="gift-choice"><input type="radio" name="gift-for" value="self"><span>Для себя</span></label></div></div>
-   <div class="gift-field"><label for="gift-email">Электронная почта получателя</label><input class="gift-input" id="gift-email" type="email" placeholder="Введите Email"></div>
-   <div class="gift-field"><label for="gift-message">Добавьте поздравление</label><textarea class="gift-textarea" id="gift-message" placeholder="Тёплые слова для получателя"></textarea></div>
-   <div class="gift-field"><label for="gift-sender">Имя отправителя</label><input class="gift-input" id="gift-sender" type="text" placeholder="Введите имя"></div>
-   <label class="gift-check"><input type="checkbox" checked><span>Сообщить мне, когда подарочная карта будет подготовлена</span></label>
-   <div class="gift-field"><span class="gift-label">Желаемое время отправки</span><div class="gift-radio-row"><label class="gift-choice"><input type="radio" name="gift-time" value="soon" checked><span>После согласования</span></label><label class="gift-choice"><input type="radio" name="gift-time" value="date"><span>Выбрать дату позже</span></label></div></div>
-   <a class="gift-submit" href="contacts.html">ОБСУДИТЬ ОФОРМЛЕНИЕ　↗</a>
-   <p class="gift-note">Отправка запроса не является оплатой или подтверждением заказа. Номинал, доступность, срок действия и правила использования подарочной карты согласуются с представителем SUPCOROS.</p>
+  <header class="gift-intro">
+    <p class="eyebrow">ПОДАРОК ОТ SUPCOROS</p>
+    <h1>Подарочная карта</h1>
+    <p>Подарите возможность познакомиться с продуктами SUPCOROS и выбрать свой растительный комплекс. Укажите желаемый номинал и детали оформления — мы поможем подготовить карту.</p>
+  </header>
+
+  <div class="gift-highlights" aria-label="О подарочной карте">
+    <article class="gift-highlight gift-highlight-green"><span class="gift-symbol">01</span><h2>Выберите сумму</h2><p>Укажите желаемый номинал подарочной карты.</p></article>
+    <article class="gift-highlight gift-highlight-blue"><span class="gift-symbol">02</span><h2>Добавьте поздравление</h2><p>Напишите несколько тёплых слов для получателя.</p></article>
+    <article class="gift-highlight gift-highlight-lime"><span class="gift-symbol">03</span><h2>Согласуйте оформление</h2><p>Уточним детали и подтвердим возможность выпуска карты.</p></article>
   </div>
- </div>
- <div class="gift-bottom"><div><h2>Подарок с природой внутри</h2><p>Подарочная карта открывает возможность познакомиться с продуктами SUPCOROS и выбрать подходящий растительный комплекс.</p></div><a class="text-link" href="catalog.html">Посмотреть каталог　 →</a></div>
+
+  <section class="gift-how">
+    <h2 class="gift-section-title">КАК ЭТО РАБОТАЕТ?</h2>
+    <div class="gift-steps">
+      <article><span>01</span><h3>Оставьте запрос</h3><p>Заполните форму и укажите контактные данные.</p></article>
+      <article><span>02</span><h3>Согласуйте детали</h3><p>Обсудим номинал, получателя и способ передачи карты.</p></article>
+      <article><span>03</span><h3>Подготовим карту</h3><p>После согласования сообщим дальнейшие шаги.</p></article>
+    </div>
+  </section>
+
+  <section class="gift-order">
+    <div class="gift-art">
+      <img src="assets/SUPCOROS_gift_card_wood_300dpi.png" alt="Подарочная карта SUPCOROS на фоне спила дерева">
+      <p>SUPCOROS — природа в основе. Наука в деталях.</p>
+    </div>
+    <div class="gift-form">
+      <h2>Оформление подарочной карты</h2>
+      <div class="gift-field"><label for="gift-value">Желаемый номинал, ₽</label><input class="gift-input" id="gift-value" name="nominal" type="number" min="1" step="1" placeholder="Укажите сумму"></div>
+      <div class="gift-field"><span class="gift-label">Карта предназначена</span><div class="gift-radio-row"><label class="gift-choice"><input type="radio" name="gift-for" value="recipient" checked><span>В подарок</span></label><label class="gift-choice"><input type="radio" name="gift-for" value="self"><span>Для себя</span></label></div></div>
+      <div class="gift-field"><label for="gift-email">Электронная почта получателя</label><input class="gift-input" id="gift-email" type="email" placeholder="Введите Email"></div>
+      <div class="gift-field"><label for="gift-message">Поздравление</label><textarea class="gift-textarea" id="gift-message" placeholder="Добавьте пожелание"></textarea></div>
+      <div class="gift-field"><label for="gift-sender">Имя отправителя</label><input class="gift-input" id="gift-sender" type="text" placeholder="Введите имя"></div>
+      <label class="gift-check"><input type="checkbox" checked><span>Сообщить мне, когда подарочная карта будет подготовлена</span></label>
+      <div class="gift-field"><span class="gift-label">Когда подготовить карту</span><div class="gift-radio-row"><label class="gift-choice"><input type="radio" name="gift-time" value="soon" checked><span>После согласования</span></label><label class="gift-choice"><input type="radio" name="gift-time" value="date"><span>Позже, к выбранной дате</span></label></div></div>
+      <a class="gift-submit" href="contacts.html">ОБСУДИТЬ ОФОРМЛЕНИЕ　↗</a>
+      <p class="gift-note">Отправка запроса не является оплатой или подтверждением заказа. Номинал, доступность, срок действия и правила использования подарочной карты согласуются с представителем SUPCOROS.</p>
+    </div>
+  </section>
+
+  <section class="gift-faq">
+    <h2 class="gift-section-title">ЧАСТЫЕ ВОПРОСЫ</h2>
+    <p class="gift-faq-lead">Коротко о заказе подарочной карты SUPCOROS</p>
+    <details open><summary>Какой номинал можно указать?</summary><p>Укажите желаемую сумму в форме. Возможность выпуска карты на выбранный номинал подтвердим при согласовании.</p></details>
+    <details><summary>Можно ли добавить поздравление?</summary><p>Да, в форме предусмотрено поле для текста поздравления получателю.</p></details>
+    <details><summary>Когда будет готова подарочная карта?</summary><p>Срок подготовки согласуется после получения запроса. Мы уточним детали и сообщим дальнейшие шаги.</p></details>
+    <details><summary>Как узнать срок действия и правила использования?</summary><p>Срок действия и условия использования необходимо уточнить у представителя SUPCOROS при оформлении.</p></details>
+  </section>
+
+  <div class="gift-bottom"><div><h2>Подарок с природой внутри</h2><p>Познакомьтесь с растительными и белково-растительными комплексами SUPCOROS.</p></div><a class="text-link" href="catalog.html">Посмотреть каталог　 →</a></div>
 </section>
 </main>
 <section class="footer-watercolor-logo" aria-label="SUPCOROS"><img src="assets/SUPCOROS_watercolor_footer_1_300dpi.png" alt="SUPCOROS — природа в основе, наука в деталях"></section>
