@@ -216,8 +216,8 @@
       // Place the language switch directly after the navigation links, beside Contacts.
       const nav=btn.closest(".header-inner")?.querySelector(".main-nav");
       if(nav && btn.parentElement!==nav){
-        const holder=document.createElement("div");holder.className="language-control";
-        nav.insertAdjacentElement("afterend",holder);holder.appendChild(btn);
+        const holder=document.createElement("span");holder.className="language-control";
+        nav.appendChild(holder);holder.appendChild(btn);
       }
       if(btn.dataset.i18nReady)return;btn.dataset.i18nReady="1";
       btn.textContent="◎ "+(localStorage.getItem("supcoros-lang")||"ru").toUpperCase()+"⌄";
@@ -233,7 +233,7 @@
         btn.parentElement.style.position="relative";btn.parentElement.appendChild(menu);
       });
     });
-    const css=document.createElement("style");css.textContent=".language-control{order:4;flex:0 0 100%;width:100%;position:relative;display:flex;justify-content:center;align-items:center;padding:0 0 8px}.language-control button.language{appearance:none;border:0;border-radius:0;padding:5px 0 4px;background:transparent;color:#586454;font:inherit;font-size:10px;letter-spacing:inherit;line-height:inherit;cursor:pointer;white-space:nowrap}.language-control button.language:hover{color:var(--forest);border-bottom:1px solid var(--olive)}.language-menu{position:absolute;z-index:1000;right:0;top:calc(100% + 8px);display:grid;grid-template-columns:1fr 1fr;gap:3px;min-width:220px;max-height:70vh;overflow:auto;padding:8px;background:#fbfaf5;border:1px solid #dfe4d8;border-radius:8px;box-shadow:0 10px 30px #243b291c}.language-menu button{border:0;background:transparent;text-align:left;padding:8px 9px;border-radius:5px;color:#40513e;font:12px var(--sans);cursor:pointer}.language-menu button:hover,.language-menu button[aria-current=true]{background:#e9eee2}.language-menu button[aria-current=true]:after{content:' ✓'}";
+    const css=document.createElement("style");css.textContent=".main-nav .language-control{position:relative;display:inline-flex;align-items:center}.main-nav button.language{appearance:none;border:0;border-radius:0;padding:5px 0 4px;background:transparent;color:#586454;font:inherit;font-size:10px;letter-spacing:inherit;line-height:inherit;cursor:pointer;white-space:nowrap}.main-nav button.language:hover{color:var(--forest);border-bottom:1px solid var(--olive)}.language-menu{position:absolute;z-index:1000;right:0;top:calc(100% + 8px);display:grid;grid-template-columns:1fr 1fr;gap:3px;min-width:220px;max-height:70vh;overflow:auto;padding:8px;background:#fbfaf5;border:1px solid #dfe4d8;border-radius:8px;box-shadow:0 10px 30px #243b291c}.language-menu button{border:0;background:transparent;text-align:left;padding:8px 9px;border-radius:5px;color:#40513e;font:12px var(--sans);cursor:pointer}.language-menu button:hover,.language-menu button[aria-current=true]{background:#e9eee2}.language-menu button[aria-current=true]:after{content:' ✓'}";
     document.head.appendChild(css);
     const saved=localStorage.getItem("supcoros-lang")||"ru";apply(saved);
   }
