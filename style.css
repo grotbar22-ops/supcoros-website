@@ -512,3 +512,27 @@ a.btn:hover{
   background-image:linear-gradient(rgba(18,65,28,.02),rgba(18,65,28,.02)),url("data:image/webp;base64,UklGRr4DAABXRUJQVlA4ILIDAABwEgCdASqHAC8APr1On0qnJCKhsvYLoOAXiWVaDiV20bWQhVxrPi7RE8gpunWwK75lDjU4ebXhhv9ZqoZPYyhSJMoseF/meSCZXxArE6QDItWN+XErOWkn3bYLCI+BNBlxr8XKNhuKopwdIX84wIs631KgKSyxvUrmQivLwHwdD4dvolI81uzYoDdXQSwnrzuZZKWL/fRDiNpnaAAA/utF548BdvF032pENR89uxuUCx0IZYR/sxuDlfLIxFh55Er6V9hXx18Ed0C8uAbEix3u5xBB+WsTwYHUKNP2EmBIq3v6Snfr8Tl9SK8X2I38GJvVVc3JMQKu0cP7Ja/bpJ2ptoS2wF0ceKmHfwwvg5OSQnbY6v3csgFdAO8awtBHSUCsC7wyma8U6W9Kirc8VKFpHgelSDq0ue42PrHKmqx43PbCoo44rUDTYmbZadSvgjpj0UoBhvTmWzK/XbcFU7qHNnJfEg98Jt3p6XmD0hGtZRC7RjNb/HNdi27NObJ7/qIXf0J+d/CetgxqMpUvacoEAP8lWDRWy/YUPBV6AZ6CS0i53EZMBxy1Lq/qKmN5yzf/zIey+rSLaryhIImqkrQltImh7pjomOZ8q9AxQ6V+6mB+bxxDunHc//eCfvusNBCyzaS9yaLr0ffMqF6bC45S+etuayMpLHk14og7StuorHKFK/LMUQy3rI9psbXLrsPa7v5HAtI0cqlRGOnUG8ML+iIXAyGaWPog1oWlIh9siFAgJtQWeh7pz4/xwp6zwgmRmAGdntfj8Bntq2pWeWu7mfg1ViUswc0YroJ4hQDrxj86CAycio6TIC4AUULWmuI/DYee9pFpcTiW/4/4tJArmjcgvVdjEHXEujSgQ2j6TpbS7mzkptUPqouF/rozem3TsT0HB3yvBC+5zBTrwcLzg00drpGFrjeN7ZPYX0EzqcfkhYPXTK3LHptB5c2LvD3U+F42aNywEY0ADYr9CGOoaNArgJ2soIeX8o/CFVYVkL5YpfowZQl1w8N1R6Qi54f+Ni1SgP1iCdwkHce+0GPHtDTTjxQJTVTOMCkNJQe773J4Hle6tnSOcJhv4MbZ4NbtiXqcp8NgO2naWpDWeOZRzZoU0NA7giff6stbCO+V6s34Wbfa4MV24BeULAjol4sYn7FHSIhcxUog+rtlcRkHoGMufsFYYctIdHEDf1TnKoIcIdke3SkQSQxuwQ/X6UMsK1NeyHJHlbO57Ntt5D66ky8y6JF0nqK/z4T9fD/keYAA");
   filter:brightness(1.08);
 }
+
+
+/* Static watercolor wordmark replacing the homepage product CTA */
+.product-wordmark{
+  display:inline-block;
+  margin-top:4px;
+  padding:2px 0 5px;
+  font-family:var(--serif);
+  font-size:clamp(25px,2.2vw,32px);
+  font-style:italic;
+  font-weight:400;
+  line-height:1.15;
+  letter-spacing:.005em;
+  color:#73976a;
+  background:
+    radial-gradient(ellipse at 18% 25%,#c2d69b 0%,transparent 42%),
+    radial-gradient(ellipse at 78% 70%,#47794e 0%,transparent 48%),
+    linear-gradient(110deg,#9dbb79 0%,#6f9866 48%,#47754f 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  user-select:none;
+  pointer-events:none;
+}
