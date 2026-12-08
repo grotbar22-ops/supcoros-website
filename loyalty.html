@@ -1,7 +1,92 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Программа лояльности — SUPCOROS</title><link rel="stylesheet" href="style.css"></head><body>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Программа лояльности — SUPCOROS</title><link rel="stylesheet" href="style.css"><style>
+.loyalty-page{max-width:760px;margin:0 auto;padding:36px 22px 64px;color:#263329}
+.loyalty-intro{max-width:610px;margin:0 auto 30px}
+.loyalty-intro .eyebrow{margin:0 0 12px}
+.loyalty-intro h1{font:400 clamp(30px,4vw,40px)/1.12 var(--serif);color:var(--ink);margin:0 0 13px}
+.loyalty-intro h1 em{color:var(--olive)}
+.loyalty-intro>p:last-child{max-width:590px;font:12px/1.75 var(--sans);color:#788074;margin:0}
+.loyalty-tiers,.loyalty-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.loyalty-tier{min-height:145px;border:1px solid #dfe6d9;border-radius:8px;padding:16px 14px 14px;position:relative;background:#fff;display:flex;flex-direction:column}
+.loyalty-tier:nth-child(2){border-color:#d6e0d4;background:#fcfdfb}
+.loyalty-tier:nth-child(3){border-color:#dce4c9;background:#fdfef9}
+.loyalty-tier .tier-kicker{font:700 10px var(--sans);letter-spacing:.08em;color:#8da17c;margin:0 0 22px}
+.loyalty-tier:nth-child(2) .tier-kicker{color:#78916d}
+.loyalty-tier:nth-child(3) .tier-kicker{color:#a5b84f}
+.loyalty-tier .tier-symbol{position:absolute;right:13px;top:10px;font-size:28px;color:#d9e3d2}
+.loyalty-tier:nth-child(2) .tier-symbol{color:#c6d6c1}
+.loyalty-tier:nth-child(3) .tier-symbol{color:#d7e49e}
+.loyalty-tier h2{font:600 12px var(--sans);margin:auto 0 7px;color:#303a31}
+.loyalty-tier p{font:10px/1.55 var(--sans);color:#899087;margin:0}
+.loyalty-how{margin:34px 0 32px}
+.loyalty-section-title{font:700 13px var(--sans);letter-spacing:.015em;margin:0 0 12px;color:#252d27}
+.loyalty-steps article{background:#f0f3eb;border-radius:8px;min-height:115px;padding:15px 14px}
+.loyalty-steps article:nth-child(2){background:#f2f4ee}
+.loyalty-steps article:nth-child(3){background:#f4f5ea}
+.loyalty-steps article>span{display:block;font:700 16px var(--sans);color:#91a783;margin-bottom:17px}
+.loyalty-steps article:nth-child(3)>span{color:#b0bd69}
+.loyalty-steps h3{font:600 11px var(--sans);margin:0 0 6px;color:#303a31}
+.loyalty-steps p{font:10px/1.5 var(--sans);color:#899087;margin:0}
+.loyalty-faq{margin:34px 0 0}
+.loyalty-faq-lead{font:11px var(--sans);color:#788074;margin:-4px 0 13px}
+.loyalty-faq details{border:1px solid #e6e8e5;border-bottom:0;padding:0 11px}
+.loyalty-faq details:first-of-type{border-radius:6px 6px 0 0}
+.loyalty-faq details:last-of-type{border-bottom:1px solid #e6e8e5;border-radius:0 0 6px 6px}
+.loyalty-faq summary{list-style:none;cursor:pointer;padding:11px 18px 10px 0;position:relative;font:10px var(--sans);color:#455044}
+.loyalty-faq summary::-webkit-details-marker{display:none}
+.loyalty-faq summary:after{content:"⌄";position:absolute;right:2px;top:8px;color:#8b9488;font-size:15px}
+.loyalty-faq details[open] summary:after{content:"⌃"}
+.loyalty-faq details p{font:10px/1.6 var(--sans);color:#899087;margin:0;padding:0 0 11px}
+.loyalty-cta{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border-top:1px solid #e8eae5;margin-top:28px;padding-top:20px}
+.loyalty-cta h2{font:500 19px var(--serif);margin:0 0 6px;color:#303a31}
+.loyalty-cta p{font:10px/1.6 var(--sans);color:#778071;margin:0}
+.loyalty-cta a{justify-self:end;font-size:10px}
+@media(max-width:620px){
+ .loyalty-page{padding:28px 18px 52px}
+ .loyalty-tiers,.loyalty-steps{grid-template-columns:1fr;gap:8px}
+ .loyalty-tier{min-height:0;padding:13px 14px}
+ .loyalty-tier .tier-kicker{margin-bottom:10px}
+ .loyalty-steps article{min-height:0;padding:13px 14px}
+ .loyalty-steps article>span{margin-bottom:8px}
+ .loyalty-cta{grid-template-columns:1fr;gap:10px}
+ .loyalty-cta a{justify-self:start}
+}
+</style></head><body>
 <header class="site-header"><div class="header-inner"><a class="brand brand-image" href="index.html" aria-label="SUPCOROS — главная"><img src="assets/supcoros-logo.webp" alt="SUPCOROS"></a><nav class="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="brand.html">О бренде</a><a href="cryotechnology.html">Криотехнология</a><a href="nature.html">Природа</a><a href="gift.html">Подарочная карта</a><a class="active" href="loyalty.html">Лояльность</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></nav><div class="header-right"><a class="header-action" href="catalog.html">Найти свой состав ↗</a><button class="language" type="button">◎ RU⌄</button><button class="menu-toggle" type="button" aria-label="Открыть меню" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button></div></div></header>
-<main><section class="container page-hero"><div class="breadcrumb"><a href="index.html">Главная</a>　/　Лояльность</div><div class="tech-hero editorial-hero"><div><p class="eyebrow">ПРОГРАММА ДЛЯ ПОСТОЯННЫХ ПОКУПАТЕЛЕЙ</p><h1 class="page-title">Приятно<br><em>возвращаться.</em></h1><p class="page-intro">SUPCOROS — это знакомство с разными растительными и белково-растительными комплексами. Для повторных и оптовых заказов можно уточнить специальные условия.</p><a class="btn" href="contacts.html">Уточнить условия <span>↗</span></a></div><div class="editorial-art loyalty-art"><img src="assets/home-forest.webp" alt="Акварельная иллюстрация ягод и лесных растений"></div></div></section>
-<div class="soft-band"><div class="container soft-band-inner"><h2>Внимание к тем,<br><em>кто выбирает SUPCOROS.</em></h2><p>Для постоянных покупателей и повторных заказов предусмотрена возможность уточнить индивидуальные условия. Детали зависят от состава и объёма заказа.</p></div></div>
-<section class="container page-content"><p class="eyebrow">ВОЗМОЖНОСТИ ДЛЯ ПОКУПАТЕЛЕЙ</p><h2 class="section-title">Выбирайте то,<br><em>что подходит вам.</em></h2><div class="steps"><article class="step"><span class="step-no">01</span><h3>Повторные заказы</h3><p>Свяжитесь с нами, чтобы уточнить наличие продуктов и условия повторной покупки.</p></article><article class="step"><span class="step-no">02</span><h3>Оптовые покупки</h3><p>В материалах бренда указаны специальные условия для заказов от 5 позиций.</p></article><article class="step"><span class="step-no">03</span><h3>Персональная консультация</h3><p>Поможем сориентироваться в ассортименте, ценах и доступных вариантах заказа.</p></article></div><div class="botanical-panel editorial-panel"><div class="botanical-art"><img src="assets/catalog-packages.webp" alt="Продуктовая линейка SUPCOROS"></div><div class="botanical-copy"><p class="eyebrow">ВАШ СЛЕДУЮЩИЙ ВЫБОР</p><h2>Откройте для себя<br><em>новые сочетания.</em></h2><p>Изучите каталог и познакомьтесь с составами продуктовой линейки.</p><a class="text-link" href="catalog.html">К продуктам　↗</a></div></div><p class="disclaimer">Размеры скидок, начисление бонусов и уровни программы не опубликованы. Финансовые преимущества не гарантируются до утверждения официальных правил.</p></section></main>
+<main>
+<section class="loyalty-page">
+  <header class="loyalty-intro">
+    <p class="eyebrow">ПРОГРАММА ДЛЯ ПОСТОЯННЫХ ПОКУПАТЕЛЕЙ</p>
+    <h1>Приятно <em>возвращаться.</em></h1>
+    <p>SUPCOROS — это знакомство с разными растительными и белково-растительными комплексами. Для повторных и оптовых заказов можно уточнить специальные условия.</p>
+  </header>
+
+  <div class="loyalty-tiers" aria-label="Возможности для покупателей">
+    <article class="loyalty-tier"><span class="tier-symbol">✳</span><p class="tier-kicker">01 / ПОКУПКИ</p><h2>Повторные заказы</h2><p>Уточните наличие продуктов и условия повторной покупки.</p></article>
+    <article class="loyalty-tier"><span class="tier-symbol">✳</span><p class="tier-kicker">02 / ОБЪЁМ</p><h2>Оптовые покупки</h2><p>Специальные условия для заказов от 5 позиций.</p></article>
+    <article class="loyalty-tier"><span class="tier-symbol">✳</span><p class="tier-kicker">03 / ПОДДЕРЖКА</p><h2>Личная консультация</h2><p>Поможем сориентироваться в ассортименте и вариантах заказа.</p></article>
+  </div>
+
+  <section class="loyalty-how">
+    <h2 class="loyalty-section-title">КАК ЭТО РАБОТАЕТ?</h2>
+    <div class="loyalty-steps">
+      <article><span>01</span><h3>Свяжитесь с нами</h3><p>Расскажите, какие продукты и объём заказа вас интересуют.</p></article>
+      <article><span>02</span><h3>Уточните условия</h3><p>Мы проверим наличие и расскажем о доступных вариантах покупки.</p></article>
+      <article><span>03</span><h3>Оформите заказ</h3><p>Согласуем состав заказа и поможем с дальнейшими шагами.</p></article>
+    </div>
+  </section>
+
+  <section class="loyalty-faq">
+    <h2 class="loyalty-section-title">ЧАСТЫЕ ВОПРОСЫ</h2>
+    <p class="loyalty-faq-lead">Ответы на вопросы о специальных условиях SUPCOROS</p>
+    <details open><summary>Как стать постоянным покупателем?</summary><p>Свяжитесь с нами и расскажите, какие продукты вас интересуют. Мы поможем сориентироваться в ассортименте и повторных заказах.</p></details>
+    <details><summary>Есть ли специальные условия для оптовых заказов?</summary><p>Для заказов от 5 позиций можно уточнить специальные условия. Детали согласуются индивидуально.</p></details>
+    <details><summary>Как узнать условия повторной покупки?</summary><p>Напишите нам, чтобы уточнить наличие продуктов, стоимость и доступные варианты повторного заказа.</p></details>
+    <details><summary>Предусмотрены ли фиксированные скидки или бонусные уровни?</summary><p>Размеры скидок, начисление бонусов и уровни программы пока не опубликованы. Актуальные условия можно уточнить у представителя SUPCOROS.</p></details>
+    <details><summary>Где получить консультацию?</summary><p>Перейдите в раздел контактов и отправьте нам запрос. Мы поможем с выбором и оформлением заказа.</p></details>
+  </section>
+
+  <div class="loyalty-cta"><div><h2>Ваш следующий выбор</h2><p>Изучите каталог и познакомьтесь с составами продуктовой линейки SUPCOROS.</p></div><a class="text-link" href="catalog.html">К продуктам　↗</a></div>
+</section>
+</main>
 <section class="footer-watercolor-logo" aria-label="SUPCOROS"><img src="assets/SUPCOROS_watercolor_footer_1_300dpi.png" alt="SUPCOROS — природа в основе, наука в деталях"></section><footer class="footer"><div class="footer-inner"><div class="footer-top"><div><div class="footer-logo">SUPCOROS<sup>®</sup></div><p class="footer-tag">Природа в основе.<br>Наука в деталях.</p></div><div class="footer-links"><a href="catalog.html">Каталог</a><a href="cryotechnology.html">Криотехнология</a><a href="brand.html">О бренде</a></div><div class="footer-links"><a href="nature.html">Природа</a><a href="gift.html">Подарочная карта</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></div></div><div class="footer-bottom"><span>Пищевая продукция. Не является лекарственным средством.<br>Не заменяет полноценный рацион и лечение.</span><span>© 2026 SUPCOROS</span></div></div></footer></body></html>
