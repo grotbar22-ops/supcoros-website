@@ -367,7 +367,7 @@
 }
 
 
-/* Enlarge the complete desktop site composition by 30% at browser zoom 100% */
+/* Enlarge the complete desktop site composition by a further 20% (cumulative 56%) */
 @media(min-width:901px){
-  body{zoom:1.3}
+  body{zoom:1.56}
 }
