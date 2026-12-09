@@ -594,16 +594,15 @@ body:has(.hero-grid) .footer .footer-bottom{
 body:has(.hero-grid) .footer .footer-bottom{border-top-color:#23432d55}
 
 
-/* Slightly larger black typography in the homepage footer */
-body:has(.hero-grid) .footer,
-body:has(.hero-grid) .footer .footer-logo,
-body:has(.hero-grid) .footer .footer-tag,
-body:has(.hero-grid) .footer .footer-links,
-body:has(.hero-grid) .footer .footer-bottom{
+/* Larger black footer typography across every page */
+.footer,
+.footer .footer-logo,
+.footer .footer-tag,
+.footer .footer-links,
+.footer .footer-bottom{
   color:#111!important;
 }
-body:has(.hero-grid) .footer .footer-logo{font-size:30px}
-body:has(.hero-grid) .footer .footer-tag{font-size:12px}
-body:has(.hero-grid) .footer .footer-links{font-size:13px}
-body:has(.hero-grid) .footer .footer-bottom{font-size:11px}
-body:has(.hero-grid) .footer .footer-bottom{border-top-color:#111555}
+.footer .footer-logo{font-size:30px}
+.footer .footer-tag{font-size:12px}
+.footer .footer-links{font-size:13px}
+.footer .footer-bottom{font-size:11px;border-top-color:#111555}
