@@ -572,3 +572,27 @@ a.btn:hover{
   .header-inner .main-nav{gap:6px!important}
   .header-inner .main-nav a{font-size:13px!important;letter-spacing:0}
 }
+
+
+/* Botanical green backdrop for the lower homepage sections */
+body:has(.hero-grid) .center-note{
+  position:relative;
+  isolation:isolate;
+  background:
+    linear-gradient(90deg,rgba(30,67,43,.86),rgba(44,82,49,.78)),
+    url("assets/supcoros-nature-wheat.webp") center 48%/cover no-repeat;
+  color:#f5f2e7;
+}
+body:has(.hero-grid) .center-note .eyebrow,
+body:has(.hero-grid) .center-note .section-title,
+body:has(.hero-grid) .center-note .section-title em,
+body:has(.hero-grid) .center-note p{color:#f5f2e7}
+body:has(.hero-grid) .footer{
+  background:
+    linear-gradient(90deg,rgba(27,57,38,.94),rgba(35,68,43,.92)),
+    url("assets/supcoros-nature-wheat.webp") center 72%/cover no-repeat;
+}
+@media(max-width:600px){
+  body:has(.hero-grid) .center-note{background-position:center,58% center}
+  body:has(.hero-grid) .footer{background-position:center,58% center}
+}
