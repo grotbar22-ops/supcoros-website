@@ -1,4 +1,16 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Криотехнология — SUPCOROS</title><link rel="stylesheet" href="style.css"></head><body>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Криотехнология — SUPCOROS</title><link rel="stylesheet" href="style.css">
+<style>
+/* Match the cryotechnology hero proportions to the homepage portrait layout */
+.tech-hero{grid-template-columns:.92fr 1.08fr;align-items:center;min-height:540px;gap:34px;padding:20px 0 42px}
+.tech-hero>div:first-child{max-width:390px}
+.tech-hero .page-title{font-size:clamp(48px,5.2vw,72px);line-height:.98;margin:0 0 24px}
+.tech-hero .page-intro{font-size:13px;line-height:1.75;color:#777d70;max-width:370px;margin:0 0 24px}
+.tech-art{position:relative;width:min(100%,320px);height:auto;aspect-ratio:2/3;justify-self:center;overflow:hidden;background:#f5f2e8}
+.tech-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+@media(max-width:900px){.tech-hero{min-height:0;grid-template-columns:.92fr 1.08fr;gap:20px}.tech-art{width:min(100%,290px);aspect-ratio:2/3}}
+@media(max-width:600px){.tech-hero{grid-template-columns:1fr;gap:22px}.tech-art{order:-1;width:min(100%,290px);aspect-ratio:2/3}.tech-hero .page-title{font-size:48px}.tech-hero>div:first-child{max-width:100%}}
+</style>
+</head><body>
 <header class="site-header"><div class="header-inner"><a class="brand brand-image" href="index.html" aria-label="SUPCOROS — главная"><img src="assets/supcoros-logo.webp" alt="SUPCOROS"></a><nav class="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="brand.html">О бренде</a><a class="active" href="cryotechnology.html">Криотехнология</a><a href="nature.html">Природа</a><a href="gift.html">Подарочная карта</a><a href="loyalty.html">Лояльность</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></nav><div class="header-right"><a class="header-action" href="catalog.html">Найти свой состав</a><button class="language" type="button" aria-label="Язык сайта">◎ RU⌄</button><button class="menu-toggle" type="button" aria-label="Открыть меню" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button></div></div></header>
 <main><section class="container page-hero"><div class="breadcrumb">Главная　/　Криотехнология</div><div class="tech-hero"><div><p class="eyebrow">НАУКА В ДЕТАЛЯХ</p><h1 class="page-title">Бережно.<br>Продуманно.<br><em>По природе.</em></h1><p class="page-intro">Криотехнология — основа продуктов SUPCOROS. Наш подход объединяет натуральное сырьё, низкотемпературную обработку и многокомпонентные рецептуры.</p></div><div class="tech-art"><img src="assets/laboratory_plants_edge_300dpi.webp" alt="Акварельная иллюстрация лаборатории: исследование растительных ингредиентов в светлом помещении с видом на природу"></div></div></section>
 <div class="soft-band"><div class="container soft-band-inner"><h2>Что такое<br><em>криокомплекс?</em></h2><p>Это смесь ингредиентов в форме криопорошков. В SUPCOROS используются растительные и белково-растительные составляющие: зелень, овощи, фрукты, ягоды, проростки, а в BIOPRO ENERGY — также обезжиренный творог.</p></div></div>
