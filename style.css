@@ -558,5 +558,10 @@ a.btn:hover{
 }
 
 
-/* Slightly increase the breathing room between the SUPCOROS logo and navigation */
-.header-inner .main-nav{transform:translateY(8px)}
+
+/* Give the enlarged SUPCOROS logo clear space above the desktop navigation */
+@media(min-width:901px){
+  .site-header{height:140px!important;min-height:140px!important}
+  .header-inner{height:140px!important;min-height:140px!important}
+  .header-inner .main-nav{transform:translateY(12px)}
+}
