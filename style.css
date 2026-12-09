@@ -581,3 +581,14 @@ body:has(.hero-grid) .footer{
 @media(max-width:600px){
   body:has(.hero-grid) .footer{background-position:center 58%}
 }
+
+
+/* Dark green footer typography over the watercolor background */
+body:has(.hero-grid) .footer,
+body:has(.hero-grid) .footer .footer-logo,
+body:has(.hero-grid) .footer .footer-tag,
+body:has(.hero-grid) .footer .footer-links,
+body:has(.hero-grid) .footer .footer-bottom{
+  color:#23432d!important;
+}
+body:has(.hero-grid) .footer .footer-bottom{border-top-color:#23432d55}
