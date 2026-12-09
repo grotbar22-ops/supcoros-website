@@ -606,15 +606,3 @@ body:has(.hero-grid) .footer .footer-bottom{border-top-color:#23432d55}
 .footer .footer-tag{font-size:12px}
 .footer .footer-links{font-size:13px}
 .footer .footer-bottom{font-size:11px;border-top-color:#111555}
-
-
-/* Unique watercolor illustrations for the nine main sections */
-.section-art{margin-top:26px;height:220px;overflow:hidden;background:#eef0e7}
-.section-art img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 55%}
-.tech-art{overflow:hidden}
-.tech-art img{display:block;width:100%;height:100%;min-height:300px;object-fit:cover;object-position:center}
-.editorial-art img{object-fit:cover}
-.gift-banner{background-position:center;background-size:cover}
-.loyalty-artwork{height:230px;overflow:hidden;margin-top:28px;background:#eef0e7}
-.loyalty-artwork img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 55%}
-@media(max-width:600px){.section-art{height:170px}.tech-art img{min-height:230px}.loyalty-artwork{height:180px}}
