@@ -606,3 +606,19 @@ body:has(.hero-grid) .footer .footer-bottom{border-top-color:#23432d55}
 .footer .footer-tag{font-size:12px}
 .footer .footer-links{font-size:13px}
 .footer .footer-bottom{font-size:11px;border-top-color:#111555}
+
+
+/* Black typography in every page footer */
+.footer,
+.footer .footer-logo,
+.footer .footer-tag,
+.footer .footer-links,
+.footer .footer-links a,
+.footer .footer-bottom,
+.footer .footer-bottom a,
+.footer p,
+.footer a,
+.footer sup{
+  color:#000!important;
+}
+.footer .footer-bottom{border-top-color:#000!important}
