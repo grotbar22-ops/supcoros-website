@@ -556,3 +556,7 @@ a.btn:hover{
 @media(max-width:600px){
   .header-inner .brand,.header-inner .brand-image{width:330px!important;height:78px!important}
 }
+
+
+/* Slightly increase the breathing room between the SUPCOROS logo and navigation */
+.header-inner .main-nav{transform:translateY(8px)}
