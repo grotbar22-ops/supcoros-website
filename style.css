@@ -622,3 +622,14 @@ body:has(.hero-grid) .footer .footer-bottom{border-top-color:#23432d55}
   color:#000!important;
 }
 .footer .footer-bottom{border-top-color:#000!important}
+
+/* Shared botanical footer background — all SUPCOROS pages */
+.footer{
+  background-color:#294432!important;
+  background-image:
+    linear-gradient(180deg,rgba(29,51,33,.58),rgba(29,51,33,.70)),
+    url('assets/cryo-botanical_300dpi.webp')!important;
+  background-position:center bottom!important;
+  background-size:100% auto!important;
+  background-repeat:no-repeat!important;
+}
